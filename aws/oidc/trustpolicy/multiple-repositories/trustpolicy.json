@@ -11,7 +11,9 @@
         "StringLike": {
           "token.actions.githubusercontent.com:sub": [
             "repo:GITHUB_ORG/example-repo-foo:*",
-            "repo:GITHUB_ORG/example-repo-bar:*"
+            "repo:GITHUB_ORG@GITHUB_ORG_ID/example-repo-foo@EXAMPLE_REPO_FOO_ID:*",
+            "repo:GITHUB_ORG/example-repo-bar:*",
+            "repo:GITHUB_ORG@GITHUB_ORG_ID/example-repo-bar@EXAMPLE_REPO_BAR_ID:*"
           ]
         },
         "StringEquals": {
