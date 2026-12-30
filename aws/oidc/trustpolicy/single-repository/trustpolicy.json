@@ -9,8 +9,10 @@
       "Action": "sts:AssumeRoleWithWebIdentity",
       "Condition": {
         "StringLike": {
-          "token.actions.githubusercontent.com:sub":
-            "repo:GITHUB_ORG/example-repo:*"
+          "token.actions.githubusercontent.com:sub": [
+            "repo:GITHUB_ORG/example-repo:*",
+            "repo:GITHUB_ORG@GITHUB_ORG_ID/example-repo@EXAMPLE_REPO_ID:*"
+          ]
         },
         "StringEquals": {
           "token.actions.githubusercontent.com:aud": "sts.amazonaws.com"
